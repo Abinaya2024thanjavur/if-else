@@ -1,0 +1,262 @@
+
+//return bigger number
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = sc.nextInt();
+      if(a>b){
+      System.out.println(a);
+      }else{
+        System.out.println(b);
+      }
+  }
+}
+
+//return odd or even
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a%2==0){
+      System.out.println("EVEN");
+      }else{
+        System.out.println("ODD");
+      }
+  }
+}
+
+//return positive or negative integers
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) { 
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a>0){
+      System.out.println("POSITIVE");
+     } else if (a<0){
+        System.out.println("NEGATIVE");
+      }else{
+        System.out.println("ZERO");
+      }
+      }
+  }
+
+//divisible by 3 or 5
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a%3==0 || a%5==0){
+      System.out.println("YES");
+      }else{
+        System.out.println("NO");
+        
+      }
+  }
+}
+
+// take a integer positive value
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+    int  a = sc.nextInt();
+      if(a>0){
+      System.out.println(a);
+      }else{
+        System.out.println(-a);
+      }
+  }
+}
+
+//3 distanct integers
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = sc.nextInt();
+      int c = sc.nextInt();
+      if(a>b&&a>c){
+      System.out.println(a);
+      }else if(b>c){
+        System.out.println(b);
+        }else{
+          System.out.println(c);
+      }
+      }
+  }
+
+//return integers of largest value
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = sc.nextInt();
+      int c = sc.nextInt();
+      int d = sc.nextInt();
+      if(a>b && a>c && a>d){
+      System.out.println(a);
+      }else if (b>c && b>d){
+        System.out.println(b);
+        }else if(c>d){
+          System.out.println(c);
+        }else{
+          System.out.println(d);
+        }
+        }
+        }
+
+//return second smallest
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = sc.nextInt();
+      int c = sc.nextInt();
+      int tot = a+b+c;
+      int largest = ((a>b&&a>c)?a:b>c? b:c);
+      int smallest = ((a<b&&a<c)?a:b<c?b:c);
+      int middle = (tot-largest-smallest);
+      System.out.println(middle);
+      }
+}
+
+//triangle integers
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      System.out.println("Hello, World!");
+  }
+}
+
+// leap year or not
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if((a%4==0&&a%100!=0)||(a%400==0)){
+      System.out.println("YES");
+      }else{
+        System.out.println("NO");
+      }
+  }
+}
+
+// reversed integers
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int org = a;
+      int rev =0;
+      while (a!=0){
+        int digit = a%10;
+        rev = rev*10+digit;
+        a=a/10;
+      }
+      if(org==rev){
+        System.out.println("YES");
+      }
+      else{
+        System.out.println("NO");
+     
+      }
+      }
+      }
+
+//weekend
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int day = sc.nextInt();
+      switch(day){
+        case 0:
+        System.out.println("Sunday");
+        break;
+        case 1:
+        System.out.println("Monday");
+        break;
+        case 2:
+        System.out.println("Tuesday");
+        break;
+        case 3:
+          System.out.println("Wednesday");
+          break;
+          case 4:
+          System.out.println("Thursday");
+          break;
+          case 5:
+          System.out.println("Friday");
+          break;
+          case 6:
+          System.out.println("Saturday");
+          default:
+          System.out.println("Invalid");
+      }
+      
+  }
+}
+
+// grade
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int sum =0;
+      for(int i = 0;i<5;i++){
+        sum+=sc.nextInt();
+      }
+      double avg = sum/5.0;
+      String grade;
+      if(avg>=90) grade = "A";
+      else if (avg>=80)  grade = "B";
+      else if (avg>=70)  grade = "C";
+      else if ( avg>=50)grade = "D";
+      else  grade = "F";
+      
+      System.out.println(grade);
+      
+      }
+      }
+
+
+      
+      
+
+      
+
